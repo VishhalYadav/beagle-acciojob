@@ -1,0 +1,26 @@
+body{
+    margin: 12px;
+}
+.first{
+    border: 2px solid;
+    padding: 12px;
+}
+
+.first h1{
+    text-decoration: underline;
+    font-size: 40px;
+    margin-top: 0;
+}
+
+p{
+    font-size: 20px;
+}
+
+p a{
+    text-decoration: none;
+}
+
+.second h1, .third h1{
+    text-decoration: underline;
+    font-size: 40px;
+}
